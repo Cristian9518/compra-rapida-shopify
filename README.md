@@ -1,4 +1,4 @@
-# Quick Order para Shopify
+# Formulario de compra para Shopify · Quick Order
 
 **Caso de estudio técnico · Aplicación privada de e-commerce**
 
