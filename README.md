@@ -221,17 +221,17 @@ Quick Order contempla cuatro planes comerciales definidos en el código:
 
 Todas las capturas corresponden a la interfaz actual de Quick Order con datos de demostración.
 
-### Panel, mercados e integraciones
+### Panel y mercados
 
 ![Panel actual de Quick Order con accesos a ofertas, carritos abandonados, apariencia y estadísticas](screenshots/01-panel.webp)
 
 ![Configuración de mercados y cobertura por país, departamento y municipio](screenshots/02-mercados.webp)
 
-![Integraciones y webhooks de Quick Order con eventos de intención](screenshots/03-webhooks.webp)
-
 ### Editor y constructor visual
 
 ![Editor de una oferta con ofertas por cantidad, precios, badges y variantes](screenshots/04-editor-ofertas.webp)
+
+![Configuración detallada de una oferta por cantidad: precio, precio anterior, título, subtítulo, badge, mensaje de ahorro, beneficios e imagen](screenshots/17-configuracion-oferta.webp)
 
 ![Constructor visual con estructura de bloques, vista previa en vivo y propiedades del bloque](screenshots/05-constructor-formulario.webp)
 
@@ -244,6 +244,24 @@ Todas las capturas corresponden a la interfaz actual de Quick Order con datos de
 ![Estilos independientes para botón embebido, widget flotante y barra flotante](screenshots/09-estilos-widgets.webp)
 
 ![Apariencia global con presets, colores, tipografía y vista previa](screenshots/10-apariencia.webp)
+
+### Integraciones y configuración
+
+![Catálogo de integraciones de Quick Order: Meta Pixel, Google Analytics 4, TikTok Pixel, Google Sheets y Webhooks](screenshots/18-integraciones.webp)
+
+<p align="center">
+  <img src="screenshots/19-integracion-meta.webp" alt="Configuración de Meta Pixel con ID de píxel, estado activo y eventos enviados" width="49%">
+  <img src="screenshots/20-integracion-ga4.webp" alt="Configuración de Google Analytics 4 con ID de medición y eventos enviados" width="49%">
+</p>
+
+<p align="center">
+  <img src="screenshots/21-integracion-tiktok.webp" alt="Configuración de TikTok Pixel con ID de píxel y eventos enviados" width="49%">
+  <img src="screenshots/22-integracion-google-sheets.webp" alt="Configuración de Google Sheets con cuenta conectada, hoja de destino y últimos envíos" width="49%">
+</p>
+
+![Webhooks de Quick Order con eventos de intención y estado de entrega](screenshots/03-webhooks.webp)
+
+<sub>Las capturas de integraciones usan identificadores y cuentas de demostración (`G-DEMO12345`, `PIXELDEMO123`, `tienda-demo@ejemplo.com`).</sub>
 
 ### Storefront y experiencia de compra
 
